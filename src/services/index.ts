@@ -1,1 +1,1 @@
-export { bsxService } from "./bsxService"
+export { grafanaService } from "./grafanaService"

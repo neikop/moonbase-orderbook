@@ -25,6 +25,7 @@ const eslintConfig = [
   },
   {
     rules: {
+      "@typescript-eslint/no-explicit-any": "warn",
       "@typescript-eslint/no-unused-vars": "warn",
       "no-unused-vars": "off",
       "react/display-name": "off",

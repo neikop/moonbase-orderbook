@@ -1,11 +1,10 @@
-import { create } from "apisauce"
+import axios from "axios"
 
-const bsxClient = create({
-  baseURL: "https://api.bsx.exchange",
-})
-
-const apiClient = create({
+const apiClient = axios.create({
   baseURL: "/",
+  headers: {
+    "Content-Type": "application/json",
+  },
 })
 
-export { apiClient, bsxClient }
+export { apiClient }

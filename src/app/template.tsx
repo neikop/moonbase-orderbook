@@ -1,15 +1,15 @@
-import { Box, Stack } from "@chakra-ui/react"
+import { Box, Grid } from "@chakra-ui/react"
 import { AppHeader } from "components/app"
 import { PropsWithChildren } from "react"
 
 const Template = ({ children }: PropsWithChildren) => {
   return (
-    <Stack gap={0} h="100vh">
+    <Grid as="main" gridTemplateRows="64px 1fr" h="100vh" templateAreas={`"header" "main"`}>
       <AppHeader />
-      <Box flex={1} overflow="auto">
+      <Box gridArea="main" px={{ md: 6 }} py={6}>
         {children}
       </Box>
-    </Stack>
+    </Grid>
   )
 }
 

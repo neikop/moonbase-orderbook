@@ -1,20 +1,23 @@
-import { Center, Container, Flex, Image } from "@chakra-ui/react"
+import { Center, Flex, Image } from "@chakra-ui/react"
 import Link from "next/link"
 
 const AppHeader = () => {
   return (
-    <Container borderBottomWidth={1} fluid px={4}>
-      <Flex alignItems="stretch" h={14} justifyContent="space-between">
-        <Center>
+    <Flex alignItems="stretch" gap={4} gridArea="header" justifyContent="space-between" px={6} shadow="sm">
+      <Flex alignItems="center" gap={10} mdDown={{ flex: 1, justifyContent: "space-between" }}>
+        <Center borderRadius={4} p={2}>
           <Link href="/">
-            <Image alt="logo" h={10} src="/favicon.ico" />
+            <Image alt="logo" h={10} src="/1matrix.png" />
           </Link>
         </Center>
-
-        {/*  */}
-        {/*  */}
+        {/* <AppSidebar /> */}
       </Flex>
-    </Container>
+
+      <Center smDown={{ bottom: 0, h: 16, left: 0, position: "fixed", right: 0, shadow: "sm" }}>
+        {/*  */}
+        {/*  */}
+      </Center>
+    </Flex>
   )
 }
 

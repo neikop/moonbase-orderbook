@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  description: "This page will help you get started with Orderbook Websocket",
-  title: "Orderbook",
+  description: "",
+  title: "1Matrix Dashboard",
 }
 
 export default function RootLayout({
